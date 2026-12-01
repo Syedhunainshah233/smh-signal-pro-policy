@@ -14,16 +14,16 @@ Home page, Privacy Policy, Terms of Service and Account deletion page for the SM
 
 ## Before publishing
 
-1. Replace every `YOUR-EMAIL@gmail.com` with your real support email (it appears in all four pages).
+1. Support email is set to `syedhunainshah120@gmail.com` in all four pages.
 2. When the app is live, change the "Coming soon on Google Play" button in `index.html` to your Play Store link.
 
 ## Publish on GitHub Pages
 
-1. Create a public repository, for example `smh-signal-pro`.
+1. Create a public repository, for example `smh-signal-pro-policy`.
 2. Upload all the files in this folder to the root of the repository.
 3. Go to **Settings › Pages**, set **Source** to *Deploy from a branch*, choose `main` and `/ (root)`, then **Save**.
-4. After a minute your site is live at `https://YOUR-USERNAME.github.io/smh-signal-pro/`.
+4. After a minute your site is live at `https://syedhunainshah233.github.io/smh-signal-pro-policy/`.
 
 Links for Play Console:
-- Privacy policy: `https://YOUR-USERNAME.github.io/smh-signal-pro/privacy.html`
-- Account deletion: `https://YOUR-USERNAME.github.io/smh-signal-pro/delete-account.html`
+- Privacy policy: `https://syedhunainshah233.github.io/smh-signal-pro-policy/privacy.html`
+- Account deletion: `https://syedhunainshah233.github.io/smh-signal-pro-policy/delete-account.html`
